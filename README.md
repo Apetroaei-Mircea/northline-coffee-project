@@ -19,6 +19,3 @@ Both versions successfully take visitors to the featured coffees. The more detai
 
 Compare the two hero sections, then click **Browse our coffees** on Version B. Version B originally used **Explore the coffees**. A follow-up prompt asked Codex to rename only that button while preserving its styling and destination. After the edit, the button still scrolled to the featured coffees.
 
-## Run locally
-
-Select **Code → Download ZIP** on GitHub, extract the archive, and open `index.html` inside either `Northline-Coffee_A` or `Northline-Coffee_B` in a browser. Keep each version’s files together so its styles and images load.
